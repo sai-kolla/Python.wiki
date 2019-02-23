@@ -1,0 +1,1 @@
+# correlation between Survived(target column) and Sex column in titanic Dataset.
