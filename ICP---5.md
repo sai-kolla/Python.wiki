@@ -1,5 +1,7 @@
 # correlation between Survived(target column) and Sex column in titanic Dataset.
 
+
+**Code and Output Correlation score:**
 ![](https://github.com/sai-kolla/Python/blob/master/ICP5/Documentation/icp5_2%20code%20and%20output.png)
 
 # K Means Clustering
